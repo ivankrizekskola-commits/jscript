@@ -1,12 +1,10 @@
 {
-  "name": "src",
+  "name": "biljeznica",
   "version": "1.0.0",
+  "description": "Konzolna bilježnica zadataka",
   "type": "module",
-   "scripts": {
-    "start": "node --env-file=.env main.js",
-    "dev": "node --watch --env-file=.env main.js list"
-  },
-  "dependencies": {
-    "chalk": "^6.0.1"
+  "main": "glavni.js",
+  "scripts": {
+    "start": "node glavni.js"
   }
 }
